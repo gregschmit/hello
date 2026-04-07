@@ -1,0 +1,8 @@
+# Compiled binary
+hello
+
+# Object files
+*.o
+
+# macOS
+.DS_Store
